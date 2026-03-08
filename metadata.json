@@ -1,0 +1,5 @@
+{
+  "name": "Spending Reality Check",
+  "description": "Snap a photo of a product to see how many hours of work it costs you. Find cheaper alternatives on Malaysian e-commerce platforms.",
+  "requestFramePermissions": ["camera"]
+}
